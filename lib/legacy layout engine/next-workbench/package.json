@@ -1,0 +1,33 @@
+{
+  "name": "next-workbench",
+  "version": "1.0.1",
+  "description": "CLI scaffolder for a VSCode-like workbench layout manager for Next.js.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "next-workbench": "./bin/next-workbench.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "template",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run typecheck"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.37",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.5.0"
+  }
+}

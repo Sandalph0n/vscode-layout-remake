@@ -1,0 +1,1 @@
+export { PaneCompositeComponent } from './PaneCompositeComponent'
